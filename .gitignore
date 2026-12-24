@@ -1,0 +1,20 @@
+# Secrets: never commit your Wi-Fi password
+esp-wifi-csi-detector-firmware/include/secrets.h
+
+# Your own recordings (large, and they contain information about people in your room)
+tools/data/
+tools/data_*/
+tools/old_data/
+
+# Build output and environments
+.pio/
+.venv/
+__pycache__/
+*.py[oc]
+.ipynb_checkpoints/
+tests/host_test
+tests/host_test.exe
+
+# Editors
+.vscode/
+.idea/

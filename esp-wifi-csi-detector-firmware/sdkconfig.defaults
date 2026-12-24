@@ -1,0 +1,8 @@
+# Baud 921600 so 50 CSI packets/s fit through the USB-serial bridge
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=921600
+CONFIG_ESPTOOLPY_MONITOR_BAUD=921600
+# CSI must be enabled in the Wi-Fi driver (ESP-IDF v5.x option name)
+CONFIG_ESP_WIFI_CSI_ENABLED=y
+CONFIG_FREERTOS_HZ=1000
+# Keep the serial port clean: only warnings from IDF components
+CONFIG_LOG_DEFAULT_LEVEL_WARN=y

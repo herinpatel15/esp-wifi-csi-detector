@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "ESP32 Wi-Fi CSI Presence Detector and People Counter (research prototype)"
+type: software
+authors:
+  - family-names: "Patel"
+    given-names: "Herin"
+license: MIT
+repository-code: "https://github.com/<your-username>/esp-wifi-csi-detector"
+abstract: >-
+  A research prototype that reads Wi-Fi Channel State Information (CSI) on a single ESP32,
+  extracts motion features, and runs a small neural network on the board to detect presence
+  and estimate coarse people counts.
+keywords:
+  - ESP32
+  - Wi-Fi CSI
+  - presence detection
+  - people counting
+  - TinyML
+date-released: "2026-10-28"
